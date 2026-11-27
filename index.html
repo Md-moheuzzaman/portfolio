@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Md. Moheuzzaman | Full Stack Developer</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio of Md. Moheuzzaman, Full Stack Developer working with Laravel, JavaScript and MySQL.">
+
+    <link rel="stylesheet" href="assets/css/plugins/animate.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/plugins/modal-video.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/stellarnav.css">
+    <link rel="stylesheet" href="assets/css/plugins/owl.carousel.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/button.css">
+    <link rel="stylesheet" href="assets/css/inner.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .profile-photo-frame {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            aspect-ratio: 4 / 5;
+            min-height: 0;
+            padding: 0;
+            overflow: hidden;
+            background-image: none;
+        }
+
+        .profile-photo-frame img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .wlc-title h1 .typed-name {
+            color: #fff;
+        }
+
+        .profile-hero-art {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 560px;
+        }
+
+        .profile-hero-art iframe {
+            display: block;
+            width: 100%;
+            height: 560px;
+            border: 0;
+            background: transparent;
+        }
+
+        #skills .skill-logo-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            min-height: 140px;
+            margin-bottom: 20px;
+            padding: 18px 20px;
+            background: #131617;
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 6px;
+        }
+
+        #skills .skill-logo-card .skill-logo {
+            display: grid;
+            flex: 0 0 42px;
+            width: 42px;
+            height: 42px;
+            place-items: center;
+            font-size: 32px;
+            line-height: 1;
+        }
+
+        #skills .skill-logo-card__copy {
+            min-width: 0;
+        }
+
+        #skills .skill-logo-card h5 {
+            margin: 0 0 5px;
+            color: #fff;
+            font-size: 18px;
+            text-transform: none;
+        }
+
+        #skills .skill-logo-card small {
+            color: #aab3c4;
+            font-size: 13px;
+            font-weight: 400;
+            text-transform: none;
+        }
+
+        #skills .skill-logo-card p {
+            margin: 7px 0 0;
+            color: #b4bcc7;
+            font-size: 12px;
+            line-height: 1.45;
+            text-transform: none;
+        }
+
+        #skills .skill-logo-card:hover {
+            border-color: #08d665;
+            transform: translateY(-3px);
+        }
+
+        .skill-logo--html { color: #e34f26; }
+        .skill-logo--css { color: #1572b6; }
+        .skill-logo--bootstrap { color: #7952b3; }
+        .skill-logo--javascript { color: #f7df1e; }
+        .skill-logo--php { color: #777bb4; }
+        .skill-logo--mysql { color: #4479a1; }
+        .skill-logo--jquery { color: #0769ad; }
+        .skill-logo--react { color: #61dafb; }
+        .skill-logo--laravel { color: #ff2d20; }
+
+        #skills .skill-logo-card .skill-logo--jquery {
+            font-size: 23px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        @media (max-width: 991px) {
+            .profile-hero-art {
+                display: none;
+            }
+        }
+
+        @media (max-width: 575px) {
+            #skills .skill-logo-card {
+                padding: 16px;
+            }
+        }
+
+        .name-typing-caret {
+            display: none;
+            height: .8em;
+            margin-left: 4px;
+            border-left: 3px solid #08d665;
+            vertical-align: -.05em;
+            animation: name-caret-blink .8s step-end infinite;
+        }
+
+        .name-typing-caret.is-typing {
+            display: inline-block;
+        }
+
+        @keyframes name-caret-blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .name-typing-caret {
+                animation: none;
+            }
+        }
+
+        .profile-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            font-size: 22px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .profile-brand img {
+            width: 56px;
+            height: 56px;
+            flex-shrink: 0;
+            object-fit: cover;
+            border: 2px solid #08d665;
+            border-radius: 50%;
+        }
+
+        #header.header-main {
+            top: 0;
+        }
+
+        #header .stellarnav > ul > li > a {
+            font-size: 15px;
+        }
+
+        #header .stellarnav {
+            padding-right: 56px;
+        }
+
+        #header .theme-toggle {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            z-index: 10000;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            padding: 0;
+            color: #f7d76b;
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(255, 255, 255, .28);
+            border-radius: 50%;
+            font-size: 17px;
+            cursor: pointer;
+            transform: translateY(-50%);
+            transition: color .2s, background .2s, border-color .2s;
+        }
+
+        #header .theme-toggle:hover {
+            color: #08d665;
+            border-color: #08d665;
+        }
+
+        #header .theme-toggle:focus-visible {
+            outline: 2px solid #08d665;
+            outline-offset: 3px;
+        }
+
+        .project-card {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 290px;
+            padding: 30px;
+            border: 1px solid rgba(89, 202, 128, .18);
+        }
+
+        .project-card::before {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(90deg, rgba(11, 13, 14, .97) 0%, rgba(11, 13, 14, .91) 48%, rgba(11, 13, 14, .62) 100%);
+            content: "";
+            pointer-events: none;
+        }
+
+        .project-card__image {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .7;
+        }
+
+        .project-card > *:not(.project-card__image) {
+            position: relative;
+            z-index: 2;
+        }
+
+        .project-card h2 {
+            margin: 12px 0;
+            color: #08d665;
+            font-size: 24px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .project-card p {
+            color: #fff;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 24px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .project-tags li {
+            padding: 6px 10px;
+            color: #22cd6f;
+            background: #17221c;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .project-link {
+            align-self: flex-start;
+            margin-top: auto;
+        }
+
+        .profile-contact-form {
+            padding: 35px;
+            background: #131617;
+            border: 1px solid #202628;
+            border-radius: 6px;
+        }
+
+        .profile-contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .profile-contact-form label span {
+            color: #22cd6f;
+        }
+
+        .profile-contact-form .form-control {
+            min-height: 48px;
+            margin-bottom: 18px;
+            color: #fff;
+            background: #0b0d0e;
+            border: 1px solid #3c4447;
+        }
+
+        .profile-contact-form .form-control:focus {
+            border-color: #22cd6f;
+            box-shadow: none;
+        }
+
+        .profile-contact-form textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .profile-submit {
+            padding: 14px 28px;
+            color: #fff;
+            background: #08d665;
+            border: 0;
+            border-radius: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        .profile-submit:hover,
+        .profile-submit:focus {
+            background: #06a950;
+        }
+
+        .profile-form-note,
+        #form-status {
+            margin: 18px 0 0;
+            color: #999;
+            font-size: 14px;
+        }
+
+        #form-status {
+            color: #22cd6f;
+        }
+
+        @media (min-width: 1200px) {
+            #header .container {
+                max-width: 1280px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .heading strong.filltext {
+                font-size: 50px;
+            }
+
+            .profile-brand {
+                gap: 7px;
+                font-size: 16px;
+            }
+
+            .profile-brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .project-card {
+                min-height: 0;
+                margin-bottom: 24px;
+            }
+
+            .profile-contact-form {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 991px) {
+            #header .stellarnav {
+                padding-right: 0;
+            }
+
+            #header .theme-toggle {
+                right: 92px;
+            }
+        }
+
+        @media (min-width: 1440px) {
+            #header .theme-toggle {
+                position: fixed;
+                top: 20px;
+                right: 4.5vw;
+                transform: none;
+            }
+        }
+
+        body.light-mode,
+        body.light-mode .site.site-black {
+            color: #34443b;
+            background-color: #f6f8f7;
+        }
+
+        body.light-mode #header.header-main {
+            background: #fff;
+            border-bottom-color: #dfe6e2;
+        }
+
+        body.light-mode #header .profile-brand,
+        body.light-mode #header .stellarnav > ul > li > a {
+            color: #26352e;
+        }
+
+        body.light-mode #header .stellarnav.mobile ul {
+            background: #fff;
+        }
+
+        body.light-mode #header .stellarnav.mobile li a {
+            border-color: rgba(38, 53, 46, .14);
+        }
+
+        body.light-mode #header .stellarnav .menu-toggle span.bars span {
+            background: #26352e;
+        }
+
+        body.light-mode #header .theme-toggle {
+            color: #50645a;
+            background: #f5f7f6;
+            border-color: #cbd6d0;
+        }
+
+        body.light-mode .welcome__wrap1 {
+            background: #f3f7f4;
+        }
+
+        body.light-mode .wlc-title h1,
+        body.light-mode .wlc-title h1 .typed-name {
+            color: #26352e;
+        }
+
+        body.light-mode .wlc-title p {
+            color: #4d5d54;
+        }
+
+        body.light-mode .about-area1 {
+            background: #fff;
+        }
+
+        body.light-mode h1,
+        body.light-mode h2,
+        body.light-mode h3,
+        body.light-mode h4,
+        body.light-mode h5,
+        body.light-mode h6 {
+            color: #26352e;
+        }
+
+        body.light-mode .heading.white h2,
+        body.light-mode .heading.white p,
+        body.light-mode .info-content p {
+            color: #34443b;
+        }
+
+        body.light-mode .heading strong.filltext {
+            -webkit-text-stroke-color: rgba(38, 53, 46, .14);
+        }
+
+        body.light-mode #skills {
+            background: #f0f4f2;
+        }
+
+        body.light-mode #skills .skill-logo-card {
+            background: #fff;
+            border-color: #dfe6e2;
+            box-shadow: 0 14px 28px rgba(37, 55, 46, .09);
+        }
+
+        body.light-mode #skills .skill-logo-card h5 {
+            color: #26352e;
+        }
+
+        body.light-mode #skills .skill-logo-card small,
+        body.light-mode #skills .skill-logo-card p {
+            color: #52635a;
+        }
+
+        body.light-mode #projects .project-card h2 {
+            color: #08d665;
+        }
+
+        body.light-mode #projects .project-card > small,
+        body.light-mode #projects .project-card p {
+            color: #fff;
+        }
+
+        body.light-mode .single-service {
+            background: #fff;
+            box-shadow: 0 14px 30px rgba(37, 55, 46, .08);
+        }
+
+        body.light-mode .single-service .service-text h4 {
+            color: #08a950;
+        }
+
+        body.light-mode .single-service .service-text p {
+            color: #52635a;
+        }
+
+        body.light-mode .contact-page-area {
+            background: #f3f7f4;
+        }
+
+        body.light-mode .profile-contact-form {
+            background: #fff;
+            border-color: #dfe6e2;
+            box-shadow: 0 14px 30px rgba(37, 55, 46, .08);
+        }
+
+        body.light-mode .profile-contact-form label {
+            color: #26352e;
+        }
+
+        body.light-mode .profile-contact-form .form-control {
+            color: #26352e;
+            background: #fff;
+            border-color: #cbd6d0;
+        }
+
+        body.light-mode .profile-form-note {
+            color: #617168;
+        }
+
+        body.light-mode .footer-area1 {
+            background: #fff;
+        }
+
+        body.light-mode .footer-menu li a {
+            color: #34443b;
+        }
+
+        body.light-mode .copyright {
+            color: #617168;
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader">
+        <div class="lds-dual-ring"></div>
+    </div>
+
+    <div class="site site-black">
+        <div class="header-area header-main" id="header">
+            <a href="#home" class="up-btn" aria-label="Back to top"><i class="fal fa-angle-up"></i></a>
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-lg-4 align-self-center">
+                        <a href="#home" class="logo profile-brand">
+                            <img src="assets/img/author/mouheuzzaman.jpg" alt="">
+                            <span>Moheuzzaman</span>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-8 text-center align-self-center">
+                        <div class="main-menu">
+                            <div class="stellarnav">
+                                <ul class="navbarmneuclass" data-plugin-options='{"filter":":not(.external)"}'>
+                                    <li class="current"><a href="#home">Home</a></li>
+                                    <li><a href="#about">About</a></li>
+                                    <li><a href="#skills">Skills</a></li>
+                                    <li><a href="#projects">Projects</a></li>
+                                    <li><a href="#approach">Approach</a></li>
+                                    <li><a href="#contact">Contact</a></li>
+                                </ul>
+                                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
+                                    <i class="fas fa-sun" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="welcome-area-wrap welcome__wrap1" id="home">
+            <div class="single-welcome-area home_1">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 align-self-center">
+                            <div class="wlc-title white">
+                                <h1 class="fadeInDown animated" aria-label="Md. Moheuzzaman"><span aria-hidden="true">Md.</span> <span class="typed-name" id="typed-name" aria-hidden="true">Moheuzzaman</span><span class="name-typing-caret" aria-hidden="true"></span></h1>
+                                <p class="fadeInDown animated">Full Stack Developer. Develops complete web applications, from interface components to backend workflows.</p>
+                                <a href="#skills" class="cbtn cbnt1 fadeInDown animated">View my skills <i class="fal fa-angle-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 profile-hero-art">
+                            <iframe src="assets/emoji-art-viewer.html?embed" title="Emoji art portrait" loading="eager"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-area about-area1 section-padding" id="about">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 align-self-center">
+                        <div class="about-shape">
+                            <div class="about-img-section about-img-section1 profile-photo-frame">
+                                <img src="assets/img/author/mouheuzzaman.jpg" alt="Portrait of Md. Moheuzzaman">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1 align-self-center">
+                        <div class="heading white">
+                            <strong class="filltext">About me</strong>
+                            <small>Full Stack Developer</small>
+                            <h2>Md. <span>Moheuzzaman</span></h2>
+                            <p>Develops complete web applications, from interface components to backend workflows. Md. Moheuzzaman is interested in how user experience, business logic and data fit together. He aims to deliver features that are useful, consistent and straightforward to support.</p>
+                            <a href="#skills" class="cbtn cbnt1">Explore my skills <i class="fal fa-angle-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-area section-padding" id="skills">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 align-self-center">
+                        <div class="heading white">
+                            <strong class="filltext">my stack</strong>
+                            <small>MY SKILLS</small>
+                            <h2>Tools I <span>work with</span></h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 align-self-center">
+                        <div class="info-content">
+                            <p>Technologies for building complete applications across the frontend, backend and database.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-60"></div>
+                <div class="row">
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--html" aria-hidden="true"><i class="fab fa-html5"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>HTML</h5>
+                                <small>Frontend</small>
+                                <p>Semantic structure for accessible web pages.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--css" aria-hidden="true"><i class="fab fa-css3-alt"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>CSS</h5>
+                                <small>Frontend</small>
+                                <p>Responsive layouts and visual styling.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--bootstrap" aria-hidden="true"><i class="fab fa-bootstrap"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>Bootstrap</h5>
+                                <small>Frontend</small>
+                                <p>Responsive interfaces using a component-based framework.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--javascript" aria-hidden="true"><i class="fab fa-js"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>JavaScript</h5>
+                                <small>Frontend</small>
+                                <p>Interface components and interactive user experiences.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--php" aria-hidden="true"><i class="fab fa-php"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>PHP</h5>
+                                <small>Backend</small>
+                                <p>Server-side logic for dynamic web applications.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--mysql" aria-hidden="true"><i class="fas fa-database"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>MySQL</h5>
+                                <small>Database</small>
+                                <p>Structured data that supports application workflows.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--jquery" aria-hidden="true">jQ</span>
+                            <div class="skill-logo-card__copy">
+                                <h5>jQuery</h5>
+                                <small>Frontend</small>
+                                <p>DOM updates and interactive page behavior.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--react" aria-hidden="true"><i class="fab fa-react"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>React</h5>
+                                <small>Frontend</small>
+                                <p>Reusable components for interactive interfaces.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4">
+                        <article class="skill-box skill-logo-card">
+                            <span class="skill-logo skill-logo--laravel" aria-hidden="true"><i class="fab fa-laravel"></i></span>
+                            <div class="skill-logo-card__copy">
+                                <h5>Laravel</h5>
+                                <small>Backend</small>
+                                <p>Server-side workflows, routing and business logic.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-area section-padding" id="projects">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="heading white">
+                            <strong class="filltext">my work</strong>
+                            <small>PROJECTS</small>
+                            <h2>My<span>projects</span></h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-60"></div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <article class="skill-box project-card">
+                            <img class="project-card__image" src="assets/img/project/ecommerce-project.svg" alt="">
+                            <small>01 / E-COMMERCE</small>
+                            <h2>E-Commerce Website</h2>
+                            <p>An e-commerce project built with HTML, CSS and Bootstrap 5.</p>
+                            <ul class="project-tags" aria-label="Technologies">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Bootstrap 5</li>
+                            </ul>
+                            <a class="cbtn cbnt1 project-link" href="https://md-moheuzzaman.github.io/Bootstrap-5_Project/" target="_blank" rel="noopener noreferrer">
+                                View live project <i class="fal fa-angle-right"></i>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="skill-box project-card">
+                            <img class="project-card__image" src="assets/img/project/student-management-project.svg" alt="">
+                            <small>02 / STUDENT MANAGEMENT</small>
+                            <h2>Student Management System</h2>
+                            <p>A student management system built with PHP and MySQL.</p>
+                            <ul class="project-tags" aria-label="Technologies">
+                                <li>PHP</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <a class="cbtn cbnt1 project-link" href="https://moheuzzaman.15devs.com/sms/" target="_blank" rel="noopener noreferrer">
+                                View live project <i class="fal fa-angle-right"></i>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-area padding-bottom" id="approach">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 align-self-center">
+                        <div class="heading white">
+                            <strong class="filltext">approach</strong>
+                            <small>HOW I WORK</small>
+                            <h2>Thoughtful from <span>start to finish</span></h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 align-self-center">
+                        <div class="info-content">
+                            <p>Bringing user experience, business logic and data together in complete web applications.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-60"></div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="single-service">
+                            <div class="service-icon">
+                                <img src="assets/img/icon/service1.svg" alt="">
+                            </div>
+                            <div class="service-text">
+                                <h4>User experience</h4>
+                                <p>Designing interfaces that are easy to use and consistent across pages.</p>
+                            </div>
+                            <div class="circles-wrap">
+                                <div class="circles">
+                                    <span class="circle circle-1"></span>
+                                    <span class="circle circle-2"></span>
+                                    <span class="circle circle-3"></span>
+                                    <span class="circle circle-4"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="single-service active">
+                            <div class="service-icon">
+                                <img src="assets/img/icon/service2.svg" alt="">
+                            </div>
+                            <div class="service-text">
+                                <h4>Business logic</h4>
+                                <p>Turning requirements into reliable backend workflows.</p>
+                            </div>
+                            <div class="circles-wrap">
+                                <div class="circles">
+                                    <span class="circle circle-1"></span>
+                                    <span class="circle circle-2"></span>
+                                    <span class="circle circle-3"></span>
+                                    <span class="circle circle-4"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="single-service">
+                            <div class="service-icon">
+                                <img src="assets/img/icon/service3.svg" alt="">
+                            </div>
+                            <div class="service-text">
+                                <h4>Data fit</h4>
+                                <p>Keeping data, logic and interface working together end to end.</p>
+                            </div>
+                            <div class="circles-wrap">
+                                <div class="circles">
+                                    <span class="circle circle-1"></span>
+                                    <span class="circle circle-2"></span>
+                                    <span class="circle circle-3"></span>
+                                    <span class="circle circle-4"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-page-area inner-bg-shpes section-padding" id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 align-self-center">
+                        <div class="heading white">
+                            <strong class="filltext">Say hello</strong>
+                            <small>GET IN TOUCH</small>
+                            <h2>Send a <span>message</span></h2>
+                            <p>Have a project or a question? Share a few details using the form and I’ll be glad to hear from you.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form class="contact-form profile-contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                                <input class="form-control" id="contact-name" name="name" type="text" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+                                <input class="form-control" id="contact-email" name="email" type="email" autocomplete="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <input class="form-control" id="contact-subject" name="subject" type="text">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                                <textarea class="form-control" id="contact-message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button class="profile-submit" type="submit">Send message <i class="fal fa-angle-right"></i></button>
+                            <p class="profile-form-note">Fields marked * are required. Message delivery is not connected yet.</p>
+                            <p id="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <img src="assets/img/bg/service-bg.svg" alt="" class="inner-shape1">
+        </div>
+
+        <div class="footer-area footer-area1 section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 m-auto text-center">
+                        <div class="footer-menu">
+                            <ul>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#skills">Skills</a></li>
+                                <li><a href="#projects">Projects</a></li>
+                                <li><a href="#approach">Approach</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="space-40"></div>
+                        <div class="copyright">
+                            <p>&copy; Md. Moheuzzaman. All rights reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/plugins/jQuery.2.1.0.min.js"></script>
+    <script src="assets/js/plugins/bootstrap.min.js"></script>
+    <script src="assets/js/plugins/jquery.nav.js"></script>
+    <script src="assets/js/plugins/jquery.waypoints.min.js"></script>
+    <script src="assets/js/plugins/jquery-modal-video.min.js"></script>
+    <script src="assets/js/plugins/stellarnav.js"></script>
+    <script src="assets/js/plugins/popper.min.js"></script>
+    <script src="assets/js/plugins/owl.carousel.js"></script>
+    <script src="assets/js/plugins/wow.min.js"></script>
+    <script src="assets/js/plugins/easypiechart.min.js"></script>
+    <script src="assets/js/plugins/animatenumber.min.js"></script>
+    <script src="assets/js/plugins/circle-progress.js"></script>
+    <script src="assets/js/plugins/bars.js"></script>
+    <script src="assets/js/plugins/appear.js"></script>
+    <script src="assets/js/plugins/jquery.hoverdir.js"></script>
+    <script src="assets/js/plugins/isotop.v3.0.4.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+        const themeStorageKey = 'moheuzzaman-portfolio-theme';
+        let isLightMode = false;
+
+        try {
+            isLightMode = window.localStorage.getItem(themeStorageKey) === 'light';
+        } catch (error) {
+            console.warn('Theme preference could not be loaded from local storage.', error);
+        }
+
+        const applyTheme = function (lightMode) {
+            document.body.classList.toggle('light-mode', lightMode);
+            themeToggle.setAttribute('aria-pressed', String(lightMode));
+            const nextModeLabel = lightMode ? 'Switch to dark mode' : 'Switch to light mode';
+            themeToggle.setAttribute('aria-label', nextModeLabel);
+            themeToggle.setAttribute('title', nextModeLabel);
+            themeIcon.className = lightMode ? 'fas fa-moon' : 'fas fa-sun';
+        };
+
+        applyTheme(isLightMode);
+        themeToggle.addEventListener('click', function () {
+            isLightMode = !document.body.classList.contains('light-mode');
+            applyTheme(isLightMode);
+            try {
+                window.localStorage.setItem(themeStorageKey, isLightMode ? 'light' : 'dark');
+            } catch (error) {
+                console.warn('Theme preference could not be saved to local storage.', error);
+            }
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            document.getElementById('form-status').textContent = 'The form passed validation, but message delivery is not configured yet.';
+        });
+
+        const typedName = document.getElementById('typed-name');
+        const typingCaret = document.querySelector('.name-typing-caret');
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (typedName && !prefersReducedMotion) {
+            const fullName = typedName.textContent;
+            typedName.textContent = '';
+            if (typingCaret) {
+                typingCaret.classList.add('is-typing');
+            }
+            let characterIndex = 0;
+            const typeNextCharacter = function () {
+                if (characterIndex >= fullName.length) {
+                    if (typingCaret) {
+                        typingCaret.classList.remove('is-typing');
+                    }
+                    return;
+                }
+
+                typedName.textContent += fullName.charAt(characterIndex);
+                characterIndex += 1;
+                if (characterIndex >= fullName.length) {
+                    if (typingCaret) {
+                        typingCaret.classList.remove('is-typing');
+                    }
+                    return;
+                }
+                window.setTimeout(typeNextCharacter, 110);
+            };
+            window.setTimeout(typeNextCharacter, 250);
+        }
+    </script>
+</body>
+</html>

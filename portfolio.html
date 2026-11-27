@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Projects | Md. Moheuzzaman</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Projects by Md. Moheuzzaman: an e-commerce website and a PHP and MySQL student management system.">
+
+    <link rel="stylesheet" href="assets/css/plugins/animate.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/plugins/modal-video.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/stellarnav.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/button.css">
+    <link rel="stylesheet" href="assets/css/inner.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .profile-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .profile-brand img {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            object-fit: cover;
+            border: 2px solid #08d665;
+            border-radius: 50%;
+        }
+
+        .project-card {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 290px;
+            padding: 30px;
+            border: 1px solid rgba(89, 202, 128, .18);
+        }
+
+        .project-card::before {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(90deg, rgba(11, 13, 14, .97) 0%, rgba(11, 13, 14, .91) 48%, rgba(11, 13, 14, .62) 100%);
+            content: "";
+            pointer-events: none;
+        }
+
+        .project-card__image {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: .7;
+        }
+
+        .project-card > *:not(.project-card__image) {
+            position: relative;
+            z-index: 2;
+        }
+
+        .project-card h2 {
+            margin: 12px 0;
+            color: #08d665;
+            font-size: 24px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .project-card p {
+            color: #fff;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 24px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .project-tags li {
+            padding: 6px 10px;
+            color: #22cd6f;
+            background: #17221c;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .project-link {
+            align-self: flex-start;
+            margin-top: auto;
+        }
+
+        @media (min-width: 1200px) {
+            #header .container {
+                max-width: 1280px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .profile-brand {
+                gap: 6px;
+                font-size: 15px;
+            }
+
+            .profile-brand img {
+                width: 36px;
+                height: 36px;
+            }
+
+            .project-card {
+                min-height: 0;
+                margin-bottom: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="preloader">
+        <div class="lds-dual-ring"></div>
+    </div>
+
+    <div class="site site-black">
+        <div class="header-banner-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-7 align-self-center">
+                        <div class="banner-comments">
+                            <div class="banner-icon">
+                                <i class="fal fa-code"></i>
+                            </div>
+                            <div class="banner-single-carousel">
+                                <p>Full Stack Developer | Laravel | JavaScript | MySQL</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-5 text-right align-self-center">
+                        <div class="banner-contact">
+                            <a href="contact.html" class="contact-btn"><i class="fal fa-angle-double-right"></i> Contact Me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-area header-main" id="header">
+            <a href="#home" class="up-btn" aria-label="Back to top"><i class="fal fa-angle-up"></i></a>
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-lg-4 align-self-center">
+                        <a href="index.html" class="logo profile-brand">
+                            <img src="assets/img/author/mouheuzzaman.jpg" alt="">
+                            <span>Moheuzzaman</span>
+                        </a>
+                    </div>
+                    <div class="col-6 col-lg-8 text-center align-self-center">
+                        <div class="main-menu">
+                            <div class="stellarnav">
+                                <ul>
+                                    <li><a href="index.html#home">Home</a></li>
+                                    <li><a href="index.html#about">About</a></li>
+                                    <li><a href="index.html#skills">Skills</a></li>
+                                    <li class="current"><a href="portfolio.html">Projects</a></li>
+                                    <li><a href="index.html#approach">Approach</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="welcome-area-wrap" style="background: url(assets/img/bg/inner-header-bg.jpg); background-size: cover; background-position: center;" id="home">
+            <div class="welcome-area inner">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="inner-wlc">
+                                <h2>Projects</h2>
+                                <h3><a href="index.html">Home</a>&nbsp;/&nbsp;Projects</h3>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 text-center">
+                            <div class="inner-filltext">
+                                <h1>My Work</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-area section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="heading white">
+                            <strong class="filltext">my work</strong>
+                            <small>PROJECTS</small>
+                            <h2>Selected <span>projects</span></h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-60"></div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <article class="skill-box project-card">
+                            <img class="project-card__image" src="assets/img/project/ecommerce-project.svg" alt="">
+                            <small>01 / E-COMMERCE</small>
+                            <h2>E-Commerce Website</h2>
+                            <p>An e-commerce project built with HTML, CSS and Bootstrap 5.</p>
+                            <ul class="project-tags" aria-label="Technologies">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Bootstrap 5</li>
+                            </ul>
+                            <a class="cbtn cbnt1 project-link" href="https://md-moheuzzaman.github.io/Bootstrap-5_Project/" target="_blank" rel="noopener noreferrer">
+                                View live project <i class="fal fa-angle-right"></i>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="col-md-6">
+                        <article class="skill-box project-card">
+                            <img class="project-card__image" src="assets/img/project/student-management-project.svg" alt="">
+                            <small>02 / STUDENT MANAGEMENT</small>
+                            <h2>Student Management System</h2>
+                            <p>A student management system built with PHP and MySQL.</p>
+                            <ul class="project-tags" aria-label="Technologies">
+                                <li>PHP</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <a class="cbtn cbnt1 project-link" href="https://moheuzzaman.15devs.com/sms/" target="_blank" rel="noopener noreferrer">
+                                View live project <i class="fal fa-angle-right"></i>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-area footer-area1 section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 m-auto text-center">
+                        <div class="footer-menu">
+                            <ul>
+                                <li><a href="index.html#about">About</a></li>
+                                <li><a href="index.html#skills">Skills</a></li>
+                                <li><a href="portfolio.html">Projects</a></li>
+                                <li><a href="index.html#approach">Approach</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="space-40"></div>
+                        <div class="copyright">
+                            <p>&copy; Md. Moheuzzaman. All rights reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/plugins/jQuery.2.1.0.min.js"></script>
+    <script src="assets/js/plugins/bootstrap.min.js"></script>
+    <script src="assets/js/plugins/jquery.nav.js"></script>
+    <script src="assets/js/plugins/jquery.waypoints.min.js"></script>
+    <script src="assets/js/plugins/jquery-modal-video.min.js"></script>
+    <script src="assets/js/plugins/stellarnav.js"></script>
+    <script src="assets/js/plugins/popper.min.js"></script>
+    <script src="assets/js/plugins/owl.carousel.js"></script>
+    <script src="assets/js/plugins/wow.min.js"></script>
+    <script src="assets/js/plugins/easypiechart.min.js"></script>
+    <script src="assets/js/plugins/animatenumber.min.js"></script>
+    <script src="assets/js/plugins/circle-progress.js"></script>
+    <script src="assets/js/plugins/bars.js"></script>
+    <script src="assets/js/plugins/appear.js"></script>
+    <script src="assets/js/plugins/jquery.hoverdir.js"></script>
+    <script src="assets/js/plugins/isotop.v3.0.4.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

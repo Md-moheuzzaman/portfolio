@@ -158,10 +158,25 @@ Description:
 ================+/+/+/+/+/+/+/+/+/=================
 */
 @media only screen and (max-width: 767px) {
+    .welcome-area-wrap.welcome__wrap1 {
+        padding-top: 80px;
+    }
+
+    .wlc-title {
+        width: 100%;
+    }
+
     .wlc-title h1{
         font-size     : 32px;
         line-height   : 36px;
         letter-spacing: 1px;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .wlc-title p {
+        max-width: 520px;
+        margin: 24px auto;
     }
    .banner-social-wrap {
         text-align : center;
@@ -177,9 +192,9 @@ Description:
     }
     .single-welcome-area {
         text-align: center;
-        height: calc(100svh - 80px);
-        min-height: 450px;
-        padding: 105px 0 60px;
+        height: auto;
+        min-height: calc(100svh - 80px);
+        padding: 50px 16px 40px;
         box-sizing: border-box;
     }
     .blog-page-social {
@@ -187,7 +202,7 @@ Description:
     }
 
     .single-welcome-area.home_1 {
-        margin-top: 80px;
+        margin-top: 0;
     }
     .header-area{
         padding: 10px 0;

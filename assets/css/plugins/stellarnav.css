@@ -776,6 +776,16 @@ body.stellarnav-noscroll-x {
 
 /* mobile nav */
 @media only screen and (max-width : 420px) {
+    .stellarnav.mobile .menu-toggle {
+        position: relative !important;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 36px !important;
+        height: 36px !important;
+        padding: 8px !important;
+        overflow: visible;
+    }
 
     .stellarnav.mobile .call-btn-mobile.third span,
     .stellarnav.mobile .location-btn-mobile.third span {

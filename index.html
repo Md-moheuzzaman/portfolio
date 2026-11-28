@@ -430,6 +430,10 @@
 
         @media (max-width: 767px) {
             #header.header-main {
+                position: fixed;
+                top: 0;
+                left: 0;
+                z-index: 10020;
                 height: 80px;
                 background: rgba(5, 8, 7, .96);
                 border-bottom: 1px solid rgba(255, 255, 255, .08);
@@ -438,6 +442,16 @@
             #header .container,
             #header .container > .row {
                 height: 100%;
+            }
+
+            #header .main-menu {
+                position: absolute;
+                top: 50%;
+                right: 64px;
+                z-index: 10030;
+                width: 36px;
+                height: 36px;
+                transform: translateY(-50%);
             }
 
             .heading strong.filltext {
@@ -450,30 +464,83 @@
             }
 
             #header .theme-toggle {
-                right: 16px;
+                position: absolute;
+                top: 50%;
+                right: 60px;
+                width: 36px;
+                height: 36px;
+                z-index: 10060;
+                transform: translateY(-50%);
+            }
+
+            #header .stellarnav.mobile {
+                position: relative;
+                top: 0;
+                right: 0;
+                width: 36px;
+                height: 36px;
+                overflow: visible;
+                transform: none;
+            }
+
+            #header .stellarnav.mobile .menu-toggle {
+                position: absolute !important;
+                top: 0;
+                right: 0;
+                display: inline-flex !important;
+                align-items: center;
+                justify-content: center;
+                width: 36px;
+                height: 36px;
+                padding: 8px;
+                text-align: center;
+                color: #fff;
+                border: 0;
+            }
+
+            #header .stellarnav.mobile .menu-toggle span.bars {
+                margin: 0;
+                top: 0;
+            }
+
+            #header .stellarnav.mobile .menu-toggle span.bars span {
+                width: 18px;
+                height: 2px;
+                margin-bottom: 4px;
+                background: #fff;
             }
 
             #header .stellarnav.mobile.right > ul,
             #header .stellarnav.mobile.left > ul {
-                width: 82vw;
-                max-width: 280px;
+                width: 86vw;
+                max-width: 340px;
+                height: 100vh;
+                height: 100dvh;
+                z-index: 10050;
+                background: #101312;
             }
 
             #header .stellarnav.mobile.right .close-menu {
-                width: 64px;
-                height: 64px;
-                margin-right: 72px;
-                padding: 20px 15px;
-                text-align: center;
-                border-bottom: 1px solid rgba(255, 255, 255, .15);
+                display: flex !important;
+                align-items: center;
+                justify-content: flex-end;
+                width: 100%;
+                height: 80px;
+                margin: 0;
+                padding: 0 22px;
+                box-sizing: border-box;
+                text-align: right;
+                border-bottom: 1px solid rgba(255, 255, 255, .12);
             }
 
             #header .stellarnav.mobile.right .close-menu .icon-close {
-                margin: 0 auto;
+                margin: 0;
             }
 
             #header .stellarnav.mobile > ul > li > a {
-                padding: 18px 24px;
+                min-height: 64px;
+                padding: 20px 24px;
+                box-sizing: border-box;
             }
 
             .project-card {
@@ -483,16 +550,6 @@
 
             .profile-contact-form {
                 padding: 24px;
-            }
-        }
-
-        @media (max-width: 991px) {
-            #header .stellarnav {
-                padding-right: 0;
-            }
-
-            #header .theme-toggle {
-                right: 92px;
             }
         }
 
@@ -519,22 +576,34 @@
                 margin-left: auto;
             }
 
-            #header .stellarnav.desktop > ul {
-                display: none !important;
-            }
-
             #header .stellarnav.desktop.mobile {
                 width: auto;
             }
 
             #header .theme-toggle {
-                right: 16px;
+                position: absolute;
+                top: 50%;
+                right: 60px;
+                width: 36px;
+                height: 36px;
+                z-index: 10060;
+                transform: translateY(-50%);
             }
 
             #header .stellarnav.mobile.right > ul,
             #header .stellarnav.mobile.left > ul {
                 width: 82vw;
                 max-width: 280px;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 991px) {
+            #header .stellarnav {
+                padding-right: 56px;
+            }
+
+            #header .theme-toggle {
+                right: 0;
             }
         }
 

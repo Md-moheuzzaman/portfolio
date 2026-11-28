@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>Md. Moheuzzaman | Full Stack Developer</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio of Md. Moheuzzaman, Full Stack Developer working with Laravel, JavaScript and MySQL.">
+    <meta name="description"
+        content="Portfolio of Md. Moheuzzaman, Full Stack Developer working with Laravel, JavaScript and MySQL.">
 
     <link rel="stylesheet" href="assets/css/plugins/animate.min.css">
     <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
@@ -111,15 +113,41 @@
             transform: translateY(-3px);
         }
 
-        .skill-logo--html { color: #e34f26; }
-        .skill-logo--css { color: #1572b6; }
-        .skill-logo--bootstrap { color: #7952b3; }
-        .skill-logo--javascript { color: #f7df1e; }
-        .skill-logo--php { color: #777bb4; }
-        .skill-logo--mysql { color: #4479a1; }
-        .skill-logo--jquery { color: #0769ad; }
-        .skill-logo--react { color: #61dafb; }
-        .skill-logo--laravel { color: #ff2d20; }
+        .skill-logo--html {
+            color: #e34f26;
+        }
+
+        .skill-logo--css {
+            color: #1572b6;
+        }
+
+        .skill-logo--bootstrap {
+            color: #7952b3;
+        }
+
+        .skill-logo--javascript {
+            color: #f7df1e;
+        }
+
+        .skill-logo--php {
+            color: #777bb4;
+        }
+
+        .skill-logo--mysql {
+            color: #4479a1;
+        }
+
+        .skill-logo--jquery {
+            color: #0769ad;
+        }
+
+        .skill-logo--react {
+            color: #61dafb;
+        }
+
+        .skill-logo--laravel {
+            color: #ff2d20;
+        }
 
         #skills .skill-logo-card .skill-logo--jquery {
             font-size: 23px;
@@ -127,7 +155,7 @@
             letter-spacing: -1px;
         }
 
-        @media (max-width: 991px) {
+        @media (min-width: 768px) and (max-width: 991px) {
             .profile-hero-art {
                 display: none;
             }
@@ -174,20 +202,11 @@
             white-space: nowrap;
         }
 
-        .profile-brand img {
-            width: 56px;
-            height: 56px;
-            flex-shrink: 0;
-            object-fit: cover;
-            border: 2px solid #08d665;
-            border-radius: 50%;
-        }
-
         #header.header-main {
             top: 0;
         }
 
-        #header .stellarnav > ul > li > a {
+        #header .stellarnav>ul>li>a {
             font-size: 15px;
         }
 
@@ -257,7 +276,7 @@
             opacity: .7;
         }
 
-        .project-card > *:not(.project-card__image) {
+        .project-card>*:not(.project-card__image) {
             position: relative;
             z-index: 2;
         }
@@ -361,6 +380,48 @@
             color: #22cd6f;
         }
 
+        .contact-direct-list {
+            display: grid;
+            gap: 14px;
+            margin-top: 34px;
+        }
+
+        .contact-direct-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: #dfe8e3;
+            font-size: 16px;
+            line-height: 1.4;
+            text-decoration: none;
+        }
+
+        .contact-direct-link i {
+            display: inline-grid;
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            place-items: center;
+            color: #08d665;
+            border: 1px solid rgba(8, 214, 101, .35);
+            border-radius: 50%;
+            font-size: 18px;
+        }
+
+        .contact-direct-link:hover,
+        .contact-direct-link:focus {
+            color: #08d665;
+        }
+
+        body.light-mode .contact-direct-link {
+            color: #34443b;
+        }
+
+        body.light-mode .contact-direct-link:hover,
+        body.light-mode .contact-direct-link:focus {
+            color: #08a64d;
+        }
+
         @media (min-width: 1200px) {
             #header .container {
                 max-width: 1280px;
@@ -368,6 +429,17 @@
         }
 
         @media (max-width: 767px) {
+            #header.header-main {
+                height: 80px;
+                background: rgba(5, 8, 7, .96);
+                border-bottom: 1px solid rgba(255, 255, 255, .08);
+            }
+
+            #header .container,
+            #header .container > .row {
+                height: 100%;
+            }
+
             .heading strong.filltext {
                 font-size: 50px;
             }
@@ -377,9 +449,31 @@
                 font-size: 16px;
             }
 
-            .profile-brand img {
-                width: 40px;
-                height: 40px;
+            #header .theme-toggle {
+                right: 16px;
+            }
+
+            #header .stellarnav.mobile.right > ul,
+            #header .stellarnav.mobile.left > ul {
+                width: 82vw;
+                max-width: 280px;
+            }
+
+            #header .stellarnav.mobile.right .close-menu {
+                width: 64px;
+                height: 64px;
+                margin-right: 72px;
+                padding: 20px 15px;
+                text-align: center;
+                border-bottom: 1px solid rgba(255, 255, 255, .15);
+            }
+
+            #header .stellarnav.mobile.right .close-menu .icon-close {
+                margin: 0 auto;
+            }
+
+            #header .stellarnav.mobile > ul > li > a {
+                padding: 18px 24px;
             }
 
             .project-card {
@@ -411,6 +505,39 @@
             }
         }
 
+        @media (pointer: coarse) {
+            #header.header-main {
+                height: 80px;
+            }
+
+            #header .stellarnav {
+                padding-right: 0;
+            }
+
+            #header .stellarnav.desktop {
+                width: 40px;
+                margin-left: auto;
+            }
+
+            #header .stellarnav.desktop > ul {
+                display: none !important;
+            }
+
+            #header .stellarnav.desktop.mobile {
+                width: auto;
+            }
+
+            #header .theme-toggle {
+                right: 16px;
+            }
+
+            #header .stellarnav.mobile.right > ul,
+            #header .stellarnav.mobile.left > ul {
+                width: 82vw;
+                max-width: 280px;
+            }
+        }
+
         body.light-mode,
         body.light-mode .site.site-black {
             color: #34443b;
@@ -423,7 +550,7 @@
         }
 
         body.light-mode #header .profile-brand,
-        body.light-mode #header .stellarnav > ul > li > a {
+        body.light-mode #header .stellarnav>ul>li>a {
             color: #26352e;
         }
 
@@ -504,7 +631,7 @@
             color: #08d665;
         }
 
-        body.light-mode #projects .project-card > small,
+        body.light-mode #projects .project-card>small,
         body.light-mode #projects .project-card p {
             color: #fff;
         }
@@ -559,6 +686,7 @@
         }
     </style>
 </head>
+
 <body>
     <div class="preloader">
         <div class="lds-dual-ring"></div>
@@ -570,8 +698,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-6 col-lg-4 align-self-center">
-                        <a href="#home" class="logo profile-brand">
-                            <img src="assets/img/author/mouheuzzaman.jpg" alt="">
+                        <a href="index.html" class="logo profile-brand">
                             <span>Moheuzzaman</span>
                         </a>
                     </div>
@@ -583,10 +710,11 @@
                                     <li><a href="#about">About</a></li>
                                     <li><a href="#skills">Skills</a></li>
                                     <li><a href="#projects">Projects</a></li>
-                                    <li><a href="#approach">Approach</a></li>
+                                    <!-- <li><a href="#approach">Approach</a></li> -->
                                     <li><a href="#contact">Contact</a></li>
                                 </ul>
-                                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
+                                <button class="theme-toggle" id="theme-toggle" type="button"
+                                    aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
                                     <i class="fas fa-sun" aria-hidden="true"></i>
                                 </button>
                             </div>
@@ -602,13 +730,18 @@
                     <div class="row">
                         <div class="col-lg-7 align-self-center">
                             <div class="wlc-title white">
-                                <h1 class="fadeInDown animated" aria-label="Md. Moheuzzaman"><span aria-hidden="true">Md.</span> <span class="typed-name" id="typed-name" aria-hidden="true">Moheuzzaman</span><span class="name-typing-caret" aria-hidden="true"></span></h1>
-                                <p class="fadeInDown animated">Full Stack Developer. Develops complete web applications, from interface components to backend workflows.</p>
-                                <a href="#skills" class="cbtn cbnt1 fadeInDown animated">View my skills <i class="fal fa-angle-right"></i></a>
+                                <h1 class="fadeInDown animated" aria-label="Md. Moheuzzaman"><span aria-hidden="true">
+                                        Md.</span> <span class="typed-name" id="typed-name"
+                                        aria-hidden="true">Moheuzzaman</span><span class="name-typing-caret"
+                                        aria-hidden="true"></span></h1>
+                                <p class="fadeInDown animated">Full Stack Developer. Develops complete web applications,
+                                    from interface components to backend workflows.</p>
+                                <a href="#about" class="cbtn cbnt1 fadeInDown animated">About Me <i
+                                        class="fal fa-angle-right"></i></a>
                             </div>
                         </div>
                         <div class="col-lg-5 profile-hero-art">
-                            <iframe src="assets/emoji-art-viewer.html?embed" title="Emoji art portrait" loading="eager"></iframe>
+                            <!-- <iframe src="assets/emoji-art-viewer.html?embed" title="Emoji art portrait" loading="eager"></iframe> -->
                         </div>
                     </div>
                 </div>
@@ -630,8 +763,14 @@
                             <strong class="filltext">About me</strong>
                             <small>Full Stack Developer</small>
                             <h2>Md. <span>Moheuzzaman</span></h2>
-                            <p>Develops complete web applications, from interface components to backend workflows. Md. Moheuzzaman is interested in how user experience, business logic and data fit together. He aims to deliver features that are useful, consistent and straightforward to support.</p>
-                            <a href="#skills" class="cbtn cbnt1">Explore my skills <i class="fal fa-angle-right"></i></a>
+                            <p>Hi, I'm Md. Moheuzzaman, a passionate Full Stack Web Developer from Bangladesh who enjoys
+                                building modern, responsive, and user-friendly web applications.
+
+                                I specialize in developing complete web solutions, working across both frontend and
+                                backend technologies. I have experience with HTML, CSS, Bootstrap, JavaScript, jQuery,
+                                PHP, MySQL, React, and Laravel.</p>
+                            <a href="#skills" class="cbtn cbnt1">Explore my skills <i
+                                    class="fal fa-angle-right"></i></a>
                         </div>
                     </div>
                 </div>
@@ -650,7 +789,8 @@
                     </div>
                     <div class="col-lg-6 align-self-center">
                         <div class="info-content">
-                            <p>Technologies for building complete applications across the frontend, backend and database.</p>
+                            <p>Technologies for building complete applications across the frontend, backend and
+                                database.</p>
                         </div>
                     </div>
                 </div>
@@ -658,7 +798,8 @@
                 <div class="row">
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--html" aria-hidden="true"><i class="fab fa-html5"></i></span>
+                            <span class="skill-logo skill-logo--html" aria-hidden="true"><i
+                                    class="fab fa-html5"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>HTML</h5>
                                 <small>Frontend</small>
@@ -668,7 +809,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--css" aria-hidden="true"><i class="fab fa-css3-alt"></i></span>
+                            <span class="skill-logo skill-logo--css" aria-hidden="true"><i
+                                    class="fab fa-css3-alt"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>CSS</h5>
                                 <small>Frontend</small>
@@ -678,7 +820,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--bootstrap" aria-hidden="true"><i class="fab fa-bootstrap"></i></span>
+                            <span class="skill-logo skill-logo--bootstrap" aria-hidden="true"><i
+                                    class="fab fa-bootstrap"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>Bootstrap</h5>
                                 <small>Frontend</small>
@@ -688,7 +831,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--javascript" aria-hidden="true"><i class="fab fa-js"></i></span>
+                            <span class="skill-logo skill-logo--javascript" aria-hidden="true"><i
+                                    class="fab fa-js"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>JavaScript</h5>
                                 <small>Frontend</small>
@@ -698,7 +842,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--php" aria-hidden="true"><i class="fab fa-php"></i></span>
+                            <span class="skill-logo skill-logo--php" aria-hidden="true"><i
+                                    class="fab fa-php"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>PHP</h5>
                                 <small>Backend</small>
@@ -708,7 +853,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--mysql" aria-hidden="true"><i class="fas fa-database"></i></span>
+                            <span class="skill-logo skill-logo--mysql" aria-hidden="true"><i
+                                    class="fas fa-database"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>MySQL</h5>
                                 <small>Database</small>
@@ -728,7 +874,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--react" aria-hidden="true"><i class="fab fa-react"></i></span>
+                            <span class="skill-logo skill-logo--react" aria-hidden="true"><i
+                                    class="fab fa-react"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>React</h5>
                                 <small>Frontend</small>
@@ -738,7 +885,8 @@
                     </div>
                     <div class="col-sm-6 col-lg-4">
                         <article class="skill-box skill-logo-card">
-                            <span class="skill-logo skill-logo--laravel" aria-hidden="true"><i class="fab fa-laravel"></i></span>
+                            <span class="skill-logo skill-logo--laravel" aria-hidden="true"><i
+                                    class="fab fa-laravel"></i></span>
                             <div class="skill-logo-card__copy">
                                 <h5>Laravel</h5>
                                 <small>Backend</small>
@@ -774,14 +922,17 @@
                                 <li>CSS</li>
                                 <li>Bootstrap 5</li>
                             </ul>
-                            <a class="cbtn cbnt1 project-link" href="https://md-moheuzzaman.github.io/Bootstrap-5_Project/" target="_blank" rel="noopener noreferrer">
+                            <a class="cbtn cbnt1 project-link"
+                                href="https://md-moheuzzaman.github.io/Bootstrap-5_Project/" target="_blank"
+                                rel="noopener noreferrer">
                                 View live project <i class="fal fa-angle-right"></i>
                             </a>
                         </article>
                     </div>
                     <div class="col-md-6">
                         <article class="skill-box project-card">
-                            <img class="project-card__image" src="assets/img/project/student-management-project.svg" alt="">
+                            <img class="project-card__image" src="assets/img/project/student-management-project.svg"
+                                alt="">
                             <small>02 / STUDENT MANAGEMENT</small>
                             <h2>Student Management System</h2>
                             <p>A student management system built with PHP and MySQL.</p>
@@ -789,7 +940,8 @@
                                 <li>PHP</li>
                                 <li>MySQL</li>
                             </ul>
-                            <a class="cbtn cbnt1 project-link" href="https://moheuzzaman.15devs.com/sms/" target="_blank" rel="noopener noreferrer">
+                            <a class="cbtn cbnt1 project-link" href="https://moheuzzaman.15devs.com/sms/"
+                                target="_blank" rel="noopener noreferrer">
                                 View live project <i class="fal fa-angle-right"></i>
                             </a>
                         </article>
@@ -798,6 +950,7 @@
             </div>
         </div>
 
+        <!--
         <div class="service-area padding-bottom" id="approach">
             <div class="container">
                 <div class="row">
@@ -876,6 +1029,7 @@
                 </div>
             </div>
         </div>
+        -->
 
         <div class="contact-page-area inner-bg-shpes section-padding" id="contact">
             <div class="container">
@@ -885,18 +1039,33 @@
                             <strong class="filltext">Say hello</strong>
                             <small>GET IN TOUCH</small>
                             <h2>Send a <span>message</span></h2>
-                            <p>Have a project or a question? Share a few details using the form and I’ll be glad to hear from you.</p>
+                            <p>Have a project or a question? Share a few details using the form and I’ll be glad to hear
+                                from you.</p>
+                        </div>
+                        <div class="contact-direct-list">
+                            <a class="contact-direct-link" href="mailto:moheuzzaman.dev@gmail.com">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <span>moheuzzaman.dev@gmail.com</span>
+                            </a>
+                            <a class="contact-direct-link" href="https://github.com/Md-moheuzzaman/" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                                <span>Github</span>
+                            </a>
                         </div>
                     </div>
                     <div class="col-lg-7">
-                        <form class="contact-form profile-contact-form" id="contact-form">
+                        <form class="contact-form profile-contact-form" id="contact-form"
+                            action="https://formspree.io/f/xljbknbp" method="POST">
                             <div class="form-group">
                                 <label for="contact-name">Name <span aria-hidden="true">*</span></label>
-                                <input class="form-control" id="contact-name" name="name" type="text" autocomplete="name" required>
+                                <input class="form-control" id="contact-name" name="name" type="text"
+                                    autocomplete="name" required>
                             </div>
                             <div class="form-group">
                                 <label for="contact-email">Email <span aria-hidden="true">*</span></label>
-                                <input class="form-control" id="contact-email" name="email" type="email" autocomplete="email" required>
+                                <input class="form-control" id="contact-email" name="email" type="email"
+                                    autocomplete="email" required>
                             </div>
                             <div class="form-group">
                                 <label for="contact-subject">Subject</label>
@@ -904,10 +1073,12 @@
                             </div>
                             <div class="form-group">
                                 <label for="contact-message">Message <span aria-hidden="true">*</span></label>
-                                <textarea class="form-control" id="contact-message" name="message" rows="5" required></textarea>
+                                <textarea class="form-control" id="contact-message" name="message" rows="5"
+                                    required></textarea>
                             </div>
-                            <button class="profile-submit" type="submit">Send message <i class="fal fa-angle-right"></i></button>
-                            <p class="profile-form-note">Fields marked * are required. Message delivery is not connected yet.</p>
+                            <button class="profile-submit" type="submit">Send message <i
+                                    class="fal fa-angle-right"></i></button>
+                            <p class="profile-form-note">Fields marked * are required.</p>
                             <p id="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
@@ -925,7 +1096,7 @@
                                 <li><a href="#about">About</a></li>
                                 <li><a href="#skills">Skills</a></li>
                                 <li><a href="#projects">Projects</a></li>
-                                <li><a href="#approach">Approach</a></li>
+                                <!-- <li><a href="#approach">Approach</a></li> -->
                                 <li><a href="#contact">Contact</a></li>
                             </ul>
                         </div>
@@ -988,9 +1159,38 @@
             }
         });
 
-        document.getElementById('contact-form').addEventListener('submit', function (event) {
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', async function (event) {
             event.preventDefault();
-            document.getElementById('form-status').textContent = 'The form passed validation, but message delivery is not configured yet.';
+            const submitButton = contactForm.querySelector('button[type="submit"]');
+            const formStatus = document.getElementById('form-status');
+
+            submitButton.disabled = true;
+            submitButton.textContent = 'Sending...';
+            formStatus.textContent = '';
+
+            try {
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: new FormData(contactForm),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error('Form submission failed');
+                }
+
+                contactForm.reset();
+                formStatus.textContent = 'Thank you! Your message has been sent.';
+            } catch (error) {
+                console.error('Contact form submission failed.', error);
+                formStatus.textContent = 'Sorry, your message could not be sent. Please try again or email me directly.';
+            } finally {
+                submitButton.disabled = false;
+                submitButton.innerHTML = 'Send message <i class="fal fa-angle-right"></i>';
+            }
         });
 
         const typedName = document.getElementById('typed-name');
@@ -1025,4 +1225,5 @@
         }
     </script>
 </body>
+
 </html>

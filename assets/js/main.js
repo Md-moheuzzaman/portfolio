@@ -9,7 +9,9 @@ jQuery(document).ready(function($) {
       stellarnav.stellarNav({
         theme: 'light',
         breakpoint: 960,
-        position: 'right'
+        position: 'right',
+        mobileMode: navigator.maxTouchPoints > 0 || window.matchMedia('(pointer: coarse)').matches,
+        closeLabel: ''
       });
 
       //All Carousel active
